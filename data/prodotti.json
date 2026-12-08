@@ -239,24 +239,6 @@
     "data": "2026-11-11T15:50:31.106Z"
   },
   {
-    "id": "jeans",
-    "nome": "Jeans",
-    "reparto": "Jeans ragazzi",
-    "prezzo": 20,
-    "prezzo_pieno": null,
-    "taglie": [
-      "L"
-    ],
-    "foto": "/images/uploads/1794421740626-9eefc7-jeans.jpg",
-    "altre_foto": [
-      "/images/uploads/1794421742953-5ce283-jeans.jpg",
-      "/images/uploads/1794421745414-93c6d9-jeans.jpg"
-    ],
-    "descrizione": "Suply e demand\nJunior",
-    "attivo": true,
-    "data": "2026-11-11T13:37:04.774Z"
-  },
-  {
     "id": "nike-tn",
     "nome": "Nike tn",
     "reparto": "Scarpe Uomo",
