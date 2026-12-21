@@ -208,8 +208,8 @@
     "id": "dior-b22",
     "nome": "Dior B22",
     "reparto": "Scarpe Uomo",
-    "prezzo": 35,
-    "prezzo_pieno": null,
+    "prezzo": 50,
+    "prezzo_pieno": 60,
     "taglie": [
       "43"
     ],
