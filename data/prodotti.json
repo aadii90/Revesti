@@ -84,7 +84,7 @@
     "descrizione": "Usabile da entrambe le parti sia bianco che nero per bambini da 10 a 12 anni",
     "attivo": true,
     "data": "2026-11-12T15:51:51.974Z",
-    "venduto": "2026-12-27T19:33:09.978Z"
+    "venduto": null
   },
   {
     "id": "giacca-in-jeans",
@@ -100,7 +100,7 @@
     "descrizione": "Va bene anche ai ragazzi 13-15 anni",
     "attivo": true,
     "data": "2026-11-12T14:47:50.080Z",
-    "venduto": "2026-12-27T19:33:08.208Z"
+    "venduto": null
   },
   {
     "id": "tuta-hoodrich",
